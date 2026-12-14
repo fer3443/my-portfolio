@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Nav } from "./Nav";
 import { Button } from "./ui/button";
 import { MobileNav } from "./MobileNav";
@@ -17,7 +17,7 @@ export const Header = ({locale}:{locale:'es'|'en'}) => {
         <div className="hidden xl:flex items-center gap-8">
           <Nav locale={locale}/>
           <Button asChild>
-            <Link href={`/${locale}/contact`}>
+            <Link href="/contact">
               {locale === 'es' ? 'Contactame' : 'Contact me'}
             </Link>
           </Button>
