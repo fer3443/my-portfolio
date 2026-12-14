@@ -170,6 +170,29 @@
     "projects": [
       {
         "num": "01",
+        "category": "Full Stack",
+        "title": "Mi Mostrador Online",
+        "description": "A multi-store online catalog platform: each shop publishes its products with variants and orders arrive via WhatsApp. Includes an admin panel for each store and a platform panel to manage stores and subscriptions.",
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "PostgreSQL"
+          },
+          {
+            "name": "Prisma"
+          }
+        ],
+        "image": "/mi-mostrador-online.png",
+        "live": "https://mimostradoronline.com.ar/",
+        "github": "https://github.com/fer3443"
+      },
+      {
+        "num": "02",
         "category": "Frontend",
         "title": "Movil Renta",
         "description": "I participated as a Frontend developer in the Movil Renta application, a platform focused on car rentals through reservations, with Payway integration for payment processing.",
@@ -192,7 +215,7 @@
         "github": "https://github.com/fer3443"
       },
       {
-        "num": "02",
+        "num": "03",
         "category": "Full Stack",
         "title": "Precios Claros",
         "description": "An application that simplifies the management of small businesses, allowing products, stock and prices to be managed from a single place.",
