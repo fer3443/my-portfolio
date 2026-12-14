@@ -7,6 +7,7 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale: 'es',
   pathnames: {
+   '/': '/',
    '/contact': {
     es:'/contacto',
     en:'/contact'
