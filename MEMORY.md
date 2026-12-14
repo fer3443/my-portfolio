@@ -5,12 +5,11 @@ Memoria entre sesiones. Reglas de uso: ver sección "Memory" en `AGENTS.md`.
 ## Estado actual
 
 - Último release en producción: #20 (2026-11-11): nav desktop sin "Contacto" duplicado y botón Contactame corregido (#19). `dev` sincronizado con `main`.
-- En curso: `fix/navegacion-i18n`. Header, Nav, MobileNav y LocaleSwitcher pasan a `@/i18n/navigation` con rutas internas (`/services`, etc.); se agregó `'/'` a `pathnames`. Arregla: link activo nunca resaltado en `es` (comparaba `/es/services` con `/es/servicios`), redirect extra en cada clic, y cambio de idioma que mandaba a `/en/servicios`.
-- `docs/actualizar-memoria-19` quedó absorbida por esta rama; se puede borrar.
+- En `dev`, pendiente de release a `main`: #21. Header, Nav, MobileNav y LocaleSwitcher pasan a `@/i18n/navigation` con rutas internas (`/services`, etc.); se agregó `'/'` a `pathnames`. Arregla: link activo nunca resaltado en `es` (comparaba `/es/services` con `/es/servicios`), redirect extra en cada clic, y cambio de idioma que mandaba a `/en/servicios`.
 
 ## Errores conocidos sin resolver
 
-- Reportado: el botón Contactame disparaba el submit del form en `/contacto`. No se reprodujo con clic (el header está fuera del `<form>`); falta saber cómo se vio.
+- Ninguno. (El reporte del botón Contactame que disparaba el submit quedó confirmado como resuelto.)
 
 ## Decisiones (y por qué)
 
