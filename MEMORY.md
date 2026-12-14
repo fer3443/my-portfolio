@@ -4,8 +4,8 @@ Memoria entre sesiones. Reglas de uso: ver sección "Memory" en `AGENTS.md`.
 
 ## Estado actual
 
-- Último release en producción: #20 (2026-11-11): nav desktop sin "Contacto" duplicado y botón Contactame corregido (#19). `dev` sincronizado con `main`.
-- En `dev`, pendiente de release a `main`: #21. Header, Nav, MobileNav y LocaleSwitcher pasan a `@/i18n/navigation` con rutas internas (`/services`, etc.); se agregó `'/'` a `pathnames`. Arregla: link activo nunca resaltado en `es` (comparaba `/es/services` con `/es/servicios`), redirect extra en cada clic, y cambio de idioma que mandaba a `/en/servicios`.
+- Último release en producción: #22 (2026-12-14), con #21: navs y selector de idioma usan `@/i18n/navigation` con rutas internas (`/services`, etc.) y `'/'` en `pathnames`. `dev` quedó en fast-forward con `main`.
+- En curso: `feature/proyecto-mi-mostrador-online`. Agrega Mi Mostrador Online (repo privado `ecommerce-mvp`, mimostradoronline.com.ar) como proyecto 01 de Trabajos; Movil Renta pasa a 02 y Precios Claros a 03. Imagen: captura de `/t/tienda-demo` a 1440×900 en `public/mi-mostrador-online.png`.
 
 ## Errores conocidos sin resolver
 
@@ -16,7 +16,8 @@ Memoria entre sesiones. Reglas de uso: ver sección "Memory" en `AGENTS.md`.
 - Tras cada release se trae `main` a `dev` (fast-forward si es posible): evita que el merge commit del release quede solo en `main` y genere divergencia.
 - Actualizaciones solo de `MEMORY.md` pueden ir junto al siguiente cambio en vez de un PR propio, para no abrir PRs triviales.
 - Gitflow `feature|fix|docs|chore/*` → `dev` (squash) → `main` (merge commit): historial limpio en `dev` y releases claras en `main`.
-- El contenido de páginas vive en `messages/{es,en}.json`: un solo lugar para traducir; ambos archivos deben mantener la misma estructura.
+- El contenido de páginas vive en `messages/{es,en}.json`: un solo lugar para traducir; ambos archivos deben mantener la misma estructura. Editarlos por texto (no reescribir con `JSON.stringify`: cambia el formato de todo el archivo).
+- Proyectos con repo privado: el botón de GitHub de Trabajos apunta al perfil (`github.com/fer3443`), no al repo, para no dar 404.
 
 ## Errores a evitar
 
