@@ -2,7 +2,7 @@
 
 import React from "react";
 
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname, useRouter } from "@/i18n/navigation";
 import { useLocale } from "next-intl";
 
 import { IoEarthSharp } from "react-icons/io5";
@@ -21,8 +21,7 @@ export const LocaleSwitcher = ({ mobile = false }: { mobile?: boolean }) => {
   const locale = useLocale();
 
   const handleChange = (newLocale: string) => {
-    const newPath = `/${newLocale}${pathname.slice(3)}`;
-    router.push(newPath);
+    router.replace(pathname, { locale: newLocale as "es" | "en" });
   };
 
   return (
